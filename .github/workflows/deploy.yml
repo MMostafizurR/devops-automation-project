@@ -1,0 +1,20 @@
+name: CI/CD Pipeline
+
+on:
+  push:
+    branches: [ main ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      
+      - name: Build Backend Image
+        run: docker build -t my-backend ./backend
+        
+      - name: Build Frontend Image
+        run: docker build -t my-frontend ./frontend
+        
+      - name: Mock Push
+        run: echo "Images built and ready to push to Azure Container Registry (ACR)"

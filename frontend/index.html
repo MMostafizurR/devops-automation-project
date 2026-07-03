@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <h1>DevOps Assessment Frontend</h1>
+    <p id="message">Loading...</p>
+    <script>
+        fetch('/api/')
+            .then(response => response.text())
+            .then(data => document.getElementById('message').innerText = data);
+    </script>
+</body>
+</html>
