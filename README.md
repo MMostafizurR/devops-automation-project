@@ -1,5 +1,5 @@
 # DevOps Automation Project
-
+(Images/Screenshot 2026-07-04 181657.png)
 This project automates the deployment of an application infrastructure and its services using **Terraform**, **Kubernetes (AKS)**, and **GitHub Actions**.
 
 ## Features
