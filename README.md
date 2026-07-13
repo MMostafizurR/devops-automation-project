@@ -1,5 +1,5 @@
 # DevOps Automation Project
-!([Images/Screenshot 2026-07-04 181657.png](https://github.com/MMostafizurR/devops-automation-project/blob/1a04cb6b3420de199ec59c504f58effb13c65ecf/Images/Screenshot%202026-07-04%20181657.png))
+![Images/Screenshot 2026-07-04 181657.png](https://github.com/MMostafizurR/devops-automation-project/blob/1a04cb6b3420de199ec59c504f58effb13c65ecf/Images/Screenshot%202026-07-04%20181657.png)
 This project automates the deployment of an application infrastructure and its services using **Terraform**, **Kubernetes (AKS)**, and **GitHub Actions**.
 
 ## Features
